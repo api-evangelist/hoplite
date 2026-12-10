@@ -72,9 +72,32 @@ Hoplite is a cloud coding-agent platform (Y Combinator S26). You connect a GitHu
 
 Everything profiled for Hoplite is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/hoplite/](https://apis.io/providers/hoplite/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (24)
 
-- [Hoplite API](https://apis.io/apis/hoplite/hoplite-api/) — The Hoplite platform API at api.hoplite.sh. Documented through the developer docs (no public OpenAPI published as of this profiling). Surfaces include…
+- [Hoplite Attachments API](https://apis.io/apis/hoplite/hoplite-attachments-api/) — Stage, confirm, and download thread attachments.
+- [Hoplite Automations API](https://apis.io/apis/hoplite/hoplite-automations-api/) — Configure scheduled or webhook-triggered work and inspect executions.
+- [Hoplite Billing and usage API](https://apis.io/apis/hoplite/hoplite-billing-and-usage-api/) — Read plan limits, credit balances, and usage attribution.
+- [Hoplite Diffs and checkpoints API](https://apis.io/apis/hoplite/hoplite-diffs-and-checkpoints-api/) — Review code changes and restore saved workspace state.
+- [Hoplite Environment variables API](https://apis.io/apis/hoplite/hoplite-environment-variables-api/) — Manage encrypted project environment variables.
+- [Hoplite Events API](https://apis.io/apis/hoplite/hoplite-events-api/) — Replay durable events and stream live progress.
+- [Hoplite Linear API](https://apis.io/apis/hoplite/hoplite-linear-api/) — Read the Linear installation and route Linear issues into projects and repositories.
+- [Hoplite MCP servers API](https://apis.io/apis/hoplite/hoplite-mcp-servers-api/) — Manage external tool servers and their configuration.
+- [Hoplite Messages API](https://apis.io/apis/hoplite/hoplite-messages-api/) — Read, append, and export thread conversations.
+- [Hoplite Models API](https://apis.io/apis/hoplite/hoplite-models-api/) — Discover authorized models and execution capabilities.
+- [Hoplite Operation receipts API](https://apis.io/apis/hoplite/hoplite-operation-receipts-api/) — Reconcile the outcome of idempotent API writes.
+- [Hoplite Previews API](https://apis.io/apis/hoplite/hoplite-previews-api/) — Start managed previews for repository-backed threads and issue preview access.
+- [Hoplite Projects API](https://apis.io/apis/hoplite/hoplite-projects-api/) — Create and configure projects and their repository bindings.
+- [Hoplite Pull request review API](https://apis.io/apis/hoplite/hoplite-pull-request-review-api/) — Configure when the review loop fixes feedback and which reviewer apps it trusts.
+- [Hoplite Pull requests API](https://apis.io/apis/hoplite/hoplite-pull-requests-api/) — Create, inspect, and merge PRs and configure their review loops.
+- [Hoplite Repositories API](https://apis.io/apis/hoplite/hoplite-repositories-api/) — Discover connected repositories, branches, and repository configuration.
+- [Hoplite Runs API](https://apis.io/apis/hoplite/hoplite-runs-api/) — Inspect execution state, activity, and failures; stop or retry work.
+- [Hoplite Service accounts API](https://apis.io/apis/hoplite/hoplite-service-accounts-api/) — Organization identities, permissions, and credential lifecycle.
+- [Hoplite Skills API](https://apis.io/apis/hoplite/hoplite-skills-api/) — Manage organization skills available to every agent.
+- [Hoplite Swarms API](https://apis.io/apis/hoplite/hoplite-swarms-api/) — Create and direct swarms: coordinators that plan work, run it across child threads, and report back.
+- [Hoplite System API](https://apis.io/apis/hoplite/hoplite-system-api/) — Check service health and discover the available API capabilities.
+- [Hoplite Threads API](https://apis.io/apis/hoplite/hoplite-threads-api/) — Create and manage conversations and their execution configuration.
+- [Hoplite Webhooks API](https://apis.io/apis/hoplite/hoplite-webhooks-api/) — Manage event subscriptions, signing secrets, and deliveries.
+- [Hoplite Workspaces API](https://apis.io/apis/hoplite/hoplite-workspaces-api/) — Inspect recovery options and recover a thread workspace.
 
 ### Published properties
 
@@ -92,12 +115,47 @@ Model Context Protocol servers that expose the API to agents.
 
 - [hoplite](https://apis.io/servers/hoplite/hoplite/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Hoplite Agentic Access](https://apis.io/agentic-access/hoplite/hoplite-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AppendThreadMessageRequest](https://apis.io/schemas/hoplite/hoplite-append-thread-message-request/)
+- [CreateProjectRequest](https://apis.io/schemas/hoplite/hoplite-create-project-request/)
+- [CreateThreadRequest](https://apis.io/schemas/hoplite/hoplite-create-thread-request/)
+- [MessagesResponse](https://apis.io/schemas/hoplite/hoplite-messages-response/)
+- [ThreadsResponse](https://apis.io/schemas/hoplite/hoplite-threads-response/)
+- [TranscriptExport](https://apis.io/schemas/hoplite/hoplite-transcript-export/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Hoplite Context](https://apis.io/jsonld/hoplite/hoplite-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Hoplite API Rules](https://apis.io/rules/hoplite/hoplite-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Hoplite Authentication](https://apis.io/security/hoplite/hoplite-authentication/)
 - [Hoplite Domain Security](https://apis.io/security/hoplite/hoplite-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Hoplite Plans Pricing](https://apis.io/plans/hoplite/hoplite-plans-pricing/)
 
 ## Where to find this API
 
@@ -106,25 +164,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://hoplite.sh)
 - [Documentation](https://hoplite.sh/docs)
 - [Getting started](https://hoplite.sh/docs/getting-started)
+- [API reference](https://hoplite.sh/llms.txt)
 - [Pricing](https://hoplite.sh/pricing)
 - [Sign up](https://hoplite.sh/signup)
+- [Changelog](https://hoplite.sh/changelog)
 - [Blog](https://hoplite.sh/blog)
+- [Terms of service](https://hoplite.sh/terms)
+- [Privacy policy](https://hoplite.sh/privacy)
 - [Status](https://status.hoplite.sh)
 
 ## API Evangelist rating
 
-**Kin Score 36.3** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 34.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
 | Contract quality | 39.0 |
 | Contract governance | 4.5 |
-| Operational transparency | 23.7 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 52.4 |
-| Access clarity | 23.7 |
+| Access clarity | 19.1 |
 
-**Agent readiness 47.8** — agent-ready (gated down from agent-native)
+**Agent readiness 46.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -137,7 +199,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -149,8 +211,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/hoplite/](https://apis.io/providers/hoplite/).
 
