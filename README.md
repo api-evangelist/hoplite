@@ -121,16 +121,30 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Hoplite Agentic Access](https://apis.io/agentic-access/hoplite/hoplite-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (20)
 
 The data models the API reads and writes.
 
 - [AppendThreadMessageRequest](https://apis.io/schemas/hoplite/hoplite-append-thread-message-request/)
+- [BranchesResponse](https://apis.io/schemas/hoplite/hoplite-branches-response/)
+- [createMcpServerRequestschema0](https://apis.io/schemas/hoplite/hoplite-create-mcp-server-requestschema0/)
+- [createMcpServerResponseschema0](https://apis.io/schemas/hoplite/hoplite-create-mcp-server-responseschema0/)
 - [CreateProjectRequest](https://apis.io/schemas/hoplite/hoplite-create-project-request/)
 - [CreateThreadRequest](https://apis.io/schemas/hoplite/hoplite-create-thread-request/)
+- [getApiOperationResponseschema0](https://apis.io/schemas/hoplite/hoplite-get-api-operation-responseschema0/)
+- [getThreadRunStateResponseschema0](https://apis.io/schemas/hoplite/hoplite-get-thread-run-state-responseschema0/)
+- [GitHubInstallationsResponse](https://apis.io/schemas/hoplite/hoplite-git-hub-installations-response/)
+- [GitHubRepositoriesResponse](https://apis.io/schemas/hoplite/hoplite-git-hub-repositories-response/)
+- [Health](https://apis.io/schemas/hoplite/hoplite-health/)
+- [listAutomationExecutionsResponseschema2](https://apis.io/schemas/hoplite/hoplite-list-automation-executions-responseschema2/)
+- [listMcpServersResponseschema0](https://apis.io/schemas/hoplite/hoplite-list-mcp-servers-responseschema0/)
 - [MessagesResponse](https://apis.io/schemas/hoplite/hoplite-messages-response/)
+- [RepositoryInspectionResponse](https://apis.io/schemas/hoplite/hoplite-repository-inspection-response/)
+- [runAutomationResponseschema2](https://apis.io/schemas/hoplite/hoplite-run-automation-responseschema2/)
 - [ThreadsResponse](https://apis.io/schemas/hoplite/hoplite-threads-response/)
 - [TranscriptExport](https://apis.io/schemas/hoplite/hoplite-transcript-export/)
+- [updateMcpServerRequestschema0](https://apis.io/schemas/hoplite/hoplite-update-mcp-server-requestschema0/)
+- [updateMcpServerResponseschema0](https://apis.io/schemas/hoplite/hoplite-update-mcp-server-responseschema0/)
 
 #### JSON-LD (1)
 
